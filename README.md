@@ -1,16 +1,16 @@
 ### Gabriel K
 
-Industrial Engineering na Poli-USP e CTO na SysPark, em São Paulo.
+Industrial Engineering student at Poli-USP and CTO at SysPark, in São Paulo.
 
-Gosto de pegar processo que alguém ainda faz na mão e transformar em software: automação, dados e IA aplicada, de preferência perto de dinheiro e de operação.
+I like taking processes people still do by hand and turning them into software: automation, data and applied AI, ideally close to money and operations.
 
-Quase todo o meu código fica em repositório privado. Aqui ficam as ferramentas pequenas que podem servir pra mais gente:
+Almost all of my code lives in private repositories. The small tools that might be useful to other people live here:
 
-| Projeto | O que resolve |
+| Project | What it does |
 | --- | --- |
-| [conciliador](https://github.com/GBKarp/conciliador) | Cruza o extrato do banco com a planilha de vendas e mostra o que não bateu |
-| [boleto-parser](https://github.com/GBKarp/boleto-parser) | Confere o número de um boleto e extrai banco, valor e vencimento |
+| [conciliador](https://github.com/GBKarp/conciliador) | Matches a bank statement against a sales spreadsheet and shows what doesn't add up |
+| [boleto-parser](https://github.com/GBKarp/boleto-parser) | Validates a boleto (Brazilian payment slip) and extracts bank, amount and due date |
 
-**No dia a dia:** TypeScript, Node.js e Python.
+**Day to day:** TypeScript, Node.js and Python.
 
-**Contato:** [LinkedIn](https://www.linkedin.com/in/gbkarpovas)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/gbkarpovas)
