@@ -8,8 +8,9 @@ Almost all of my code lives in private repositories. The small tools that might 
 
 | Project | What it does |
 | --- | --- |
+| [contas-a-pagar](https://github.com/GBKarp/contas-a-pagar) | Turns boletos (Brazilian payment slips) into a list of what is overdue, due soon and paid. Next, Nest and Postgres |
 | [conciliador](https://github.com/GBKarp/conciliador) | Matches a bank statement against a sales spreadsheet and shows what doesn't add up |
-| [boleto-parser](https://github.com/GBKarp/boleto-parser) | Validates a boleto (Brazilian payment slip) and extracts bank, amount and due date |
+| [boleto-parser](https://github.com/GBKarp/boleto-parser) | Validates a boleto and extracts bank, amount and due date |
 
 **Day to day:** TypeScript, Node.js and Python.
 
